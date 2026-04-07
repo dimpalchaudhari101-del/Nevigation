@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Standup Artists</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Card */
+.artist-card{
+    background: white;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    overflow: hidden;
+    cursor: pointer;
+}
+
+/* Artist Image */
+.artist-card img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.artist-card:hover{
+        transform: scale(0.5);
+}
+
+/* Artist Info */
+.artist-info{
+    padding: 15px;
+    display: none;
+}
+
+/* Hide checkbox */
+.toggle{
+    display: none;
+}
+
+/* Show info on click */
+.toggle:checked + .artist-card .artist-info{
+    display: block;
+}
+
+.artist-info h2{
+    margin: 5px 0;
+}
+
+.artist-info p{
+    font-size: 14px;
+    color: #555;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Artist 1 -->
+<input type="checkbox" id="toggle1" class="toggle">
+<label for="toggle1" class="artist-card">
+    <img src="zakir.png" alt="Standup Artist">
+    <div class="artist-info">
+        <h2>Zakir Khan</h2>
+        <p>
+            Popular Indian stand-up comedian known for his storytelling,
+            relatable humor, and poetic style.
+        </p>
+        <p><strong>Famous Shows:</strong> Tathastu, Haq Se Single</p>
+    </div>
+</label>
+
+<!-- Artist 2 -->
+<input type="checkbox" id="toggle2" class="toggle">
+<label for="toggle2" class="artist-card">
+    <img src="shreya.png" alt="Standup Artist">
+    <div class="artist-info">
+        <h2>Shreya Priyam</h2>
+        <p>
+            Shreya Priyam is a multi-talented artist known for her sharp stand-up comedy,
+            mural art, and socially aware performances.
+        </p>
+        <p><strong>Famous Shows:</strong> Live Standup, Art Talks</p>
+    </div>
+</label>
+
+</body>
+</html>

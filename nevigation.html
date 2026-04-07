@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MoviePass – Movies & Live Shows</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+<style>
+/* ================= GLOBAL ================= */
+body{
+    margin: 0;
+    padding-top: 80px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: radial-gradient(circle at top, #e043bb, #c78bc7);
+    color: #eee;
+}
+
+/* ================= KEYFRAMES ================= */
+@keyframes slideDown{
+    from{ transform: translateY(-100%); }
+    to{ transform: translateY(0); }
+}
+
+@keyframes fadeUp{
+    from{ 
+        opacity: 0; 
+        transform: translateY(30px);
+     }
+    to{
+         opacity: 1;
+          transform: translateY(0); 
+        }
+}
+
+@keyframes pulse{
+    0%{
+         transform: scale(1); 
+        }
+    50%
+    { transform: scale(1.08);
+     }
+    100%
+    { transform: scale(1);
+     }
+}
+
+/* ================= NAVBAR ================= */
+.navbar{
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(12px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    animation: slideDown 1s ease-in;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+}
+
+.logo i{
+    color: #ff2d55;
+    font-size: 28px;
+}
+
+.menu{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: #ddd;
+    font-weight: 500;
+    position: relative;
+}
+
+.menu a:hover{
+    color: #ff9800;
+}
+
+.menu a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background: #ff9800;
+    transition: width 0.3s ease;
+}
+
+.menu a:hover::after{
+    width: 100%;
+}
+
+/* Login Button */
+.login-btn{
+    padding: 10px 22px;
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    animation: pulse 2.5s linear infinite;
+}
+.login-btn:active{
+    background-color: #e043bb;
+}
+
+.login-btn:hover{
+    transform: scale(1.1);
+}
+
+/* ================= HERO ================= */
+.hero{
+    height: 90vh;
+    background:
+      linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.95)),
+      radial-gradient(circle at center, #444, #000);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content{
+    max-width: 800px;
+    animation: fadeUp 1.5s ease forwards;
+}
+
+.hero h1{
+    font-size: 56px;
+    margin-bottom: 15px;
+}
+
+.hero p{
+    font-size: 20px;
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+.hero button{
+    padding: 14px 30px;
+    font-size: 18px;
+    border-radius: 30px;
+    border: none;
+    background: linear-gradient(135deg, #ff9800, #ff5722);
+    color: white;
+    cursor: pointer;
+}
+
+/* ================= FOOTER ================= */
+.footer{
+    background: #0b0b0b;
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 20px;
+    color: #aaa;
+}
+
+.footer h2{
+    color: #fff;
+}
+
+.footer p{
+    margin: 6px 0;
+}
+
+.footer p:hover{
+    color: #ff9800;
+    cursor: pointer;
+}
+
+.footer-bottom{
+    background: #000;
+    color: #777;
+    text-align: center;
+    padding: 12px;
+}
+
+/* ================= MEDIA QUERIES ================= */
+
+/* Tablets */
+@media (max-width: 992px){
+    .hero h1{
+        font-size: 42px;
+    }
+
+    .hero p{
+        font-size: 18px;
+    }
+
+    .menu{
+        gap: 15px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px){
+    body{
+        padding-top: 120px;
+    }
+
+    .navbar{
+        flex-direction: column;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .menu{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero{
+        height: auto;
+        padding: 80px 20px;
+    }
+
+    .hero h1{
+        font-size: 32px;
+    }
+
+    .hero p{
+        font-size: 16px;
+    }
+
+    .footer{
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">
+        <i class="fa-solid fa-film"></i>
+        <h1>MoviePass</h1>
+    </div>
+
+    <div class="menu">
+        <a href="#">Home</a>
+        <a href="mhome.html">Marathi Shows</a>
+        <a href="standup.html">Stand-up</a>
+        <a href="#">Plans</a>
+        <button class="login-btn">Login</button>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>Unlimited Movies & Live Shows</h1>
+        <p>Book movies, stand-up comedy, and live performances effortlessly.</p>
+        <button>Explore Shows</button>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <div>
+        <h2>MoviePass</h2>
+        <p>About Us</p>
+        <p>Careers</p>
+        <p>Press</p>
+    </div>
+
+    <div>
+        <h2>Support</h2>
+        <p>Help Center</p>
+        <p>Terms & Conditions</p>
+        <p>Privacy Policy</p>
+    </div>
+
+    <div>
+        <h2>Contact</h2>
+        <p>support@moviepass.com</p>
+        <p>Nashik, India</p>
+    </div>
+</div>
+
+<div class="footer-bottom">
+    © 2025 MoviePass | All Rights Reserved
+</div>
+
+</body>
+</html>

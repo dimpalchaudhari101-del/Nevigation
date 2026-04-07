@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<>, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         #name:focus{
+           border:2x solid pink;
+           background-color: aqua;
+            
+        }
+
+        #box:focus{
+            border: 2pxsolid gray;
+            background-color: aquamarine;
+            color: palevioletred;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <table border="4">
+            <tr>
+            <th colspan="4"><label>Registration Form</label></th>
+             </tr>
+            <tr>
+
+              <td><lable>Student Name</lable></td>
+                <td><input id="name" type="text" placeholder="First Name"></td>
+                <td><label><input  id="box" type="text" placeholder="Middle Name"></label></td>
+                <td><label><input type="text" placeholder="Last Name"></label></td>
+                
+            </tr>
+            <tr>
+                <td><label>Fathers Name</label></td>
+                <td><label><input type="text" placeholder="Father Name"></label></td>
+
+                
+                <td><label>Mother Name</label></td>
+                <td><label><input type="text" placeholder="Mother Name"></label></td>
+            </tr>
+
+            <tr>
+                  <td><label>Email Id</label></td>
+                <td><label><input type="text" placeholder="Email Id"></label></td>
+
+                
+                <td><label>Mobile NO</label></td>
+                <td><label><input type="text" placeholder="Mobile NO"></label></td>
+
+            </tr>
+
+            <tr>
+                 <td><label>Date Of Birth:</label></td>
+                 <td><input type="date"></td>
+                 
+                 <td><label>Gender</label>
+                 <label>Male</label>
+                 <input type="radio" name="Gender">
+                 <label>Female</label>
+                 <input type="radio" name="Gender"></td>
+
+            </tr>
+
+            <tr>
+                <td><label>Technology</label></td>
+                <td><label>HTML</label>
+                <input type="checkbox">
+                <label>CSS</label>
+                 <input type="checkbox">
+                 <label>BootStrap</label>
+                 <input type="checkbox"></td>
+
+                 <td><label>State</label></td>
+                <td><select>
+                    <option>Select state</option>
+                       <option>Maharashtra</option>
+                          <option>Madhya Pradesh</option>
+                             <option>Uttar Pradesh</option>
+                </select></td>
+            </tr>
+
+            <tr>
+                <td><label>City</label></td>
+               <td> <select>
+                    <option>Mumbai</option>
+                    <option>Jalgaon</option>
+                    <option>Pune</option>
+                </select></tr>
+            </tr>
+
+            <tr>
+                <td><label>Upload Photo</label></td>
+                <td><input type="file"></td>
+
+                <td><label>Upload Signature</label></td>
+                <td><input type="file"></td>
+            </tr>
+
+            <tr>
+               <td colspan="3" align="center"><button type="submit">Submit</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

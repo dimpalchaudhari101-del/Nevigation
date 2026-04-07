@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hover Effects Demo</title>
+
+<style>
+/* ---------- COMMON RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #c9baba;
+  padding: 40px;
+}
+
+/* ---------- TASK 2: PRODUCT CARD ---------- */
+.product-container {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.product-card {
+  width: 250px;
+  background: #6d3163;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+  cursor: pointer;
+
+  /* Base shadow */
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+
+  /* Smooth animation */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.product-card h3 {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #fff;
+}
+
+.product-card p {
+  color: #2aff6d;
+  font-weight: bold;
+}
+
+/* Hover Effect */
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow:
+    0 4px 8px rgba(0, 0, 0, 0.25),
+    0 10px 25px rgba(0, 0, 0, 0.35),
+    0 20px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- TASK 3: IMAGE GALLERY ---------- */
+.gallery {
+  display: flex;
+  gap: 20px;
+}
+
+.gallery-item {
+  width: 250px;
+  height: 180px;
+  overflow: hidden;
+  border-radius: 8px;
+
+  /* Small shadow for gallery */
+  box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+/* Zoom Effect */
+.gallery-item:hover img {
+  transform: scale(1.15);
+}
+</style>
+</head>
+
+<body>
+
+<h2>Task 2: Product Card Hover Effect</h2>
+<br>
+
+<div class="product-container">
+  <div class="product-card">
+    <img src="headphone.png" alt="Product">
+    <h3>Wireless Headphones</h3>
+    <p>₹2,499</p>
+  </div>
+
+  <div class="product-card">
+    <img src="watch.png" alt="Product">
+    <h3>Smart Watch</h3>
+    <p>₹3,999</p>
+  </div>
+</div>
+
+<h2>Task 3: Image Zoom on Hover</h2>
+<br>
+
+<div class="gallery">
+  <div class="gallery-item">
+    <img src="akshar.png" alt="Gallery Image">
+  </div>
+
+  <div class="gallery-item">
+    <img src="sojvad.png" alt="Gallery Image">
+  </div>
+
+  <div class="gallery-item">
+    <img src="lifafa.png" alt="Gallery Image">
+  </div>
+</div>
+
+</body>
+</html>

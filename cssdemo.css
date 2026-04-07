@@ -1,0 +1,21 @@
+.card1{
+        width:550px;
+        height:550px;
+        border: 1px solid rgb(27, 24, 24);
+        background-color: rgb(252, 252, 252);
+        padding: 20px ;
+        margin-bottom: 50px;
+        box-sizing: border-box;
+        box-shadow: 10px 10px 10px 10px rgb(240, 235, 240);
+        border-radius: 10px;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 20px;
+        margin: auto;
+        margin-bottom:40px;
+    }
+    .card1 img{
+        width: 100%;
+    }
+    .card1 h1 h3 h2 p p{
+        padding-left: 50px;
+    }

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background-color: antiquewhite;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+        }
+
+        .logo {
+            color: hsl(6, 95%, 50%);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo img {
+            width: 40px;
+            height: 40px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        .menu a {
+            text-decoration: none;
+            padding: 0 15px;
+            color: black;
+            font-weight: 500;
+        }
+
+        .menu a:hover {
+            color: #1405db;
+        }
+
+        .btn button {
+            border: none;
+            background-color: #1405db;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn button:hover {
+            background-color: #0f04b0;
+        }
+
+        .hero-section {
+            background-image: url("nature.jpg");
+            height: 300px;
+            width: 100%;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .hero-section h1,
+        .hero-section h2 {
+            color: white;
+            margin: 5px 0;
+        }
+
+        .hero-section img {
+            width: 80px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="logo">
+            <img src="about.jpg" alt="Logo">
+            <h3>sumago</h3>
+        </div>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="btn">
+            <button>Login</button>
+        </div>
+    </div>
+
+    <div class="hero-section">
+        <h1>NASHIK</h1>
+        <img src="akshar.png" alt="Akshar">
+        <h2>Akshar Akshar tuzech aahe</h2>
+    </div>
+
+</body>
+</html>
